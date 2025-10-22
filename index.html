@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vacinação no Brasil - Informações Oficiais</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyIDJMMTMuMDkgOC4yNkwyMSA5TDEzLjA5IDE1Ljc0TDEyIDIyTDEwLjkxIDE1Ljc0TDMgOUwxMC45MSA4LjI2TDEyIDJaIiBmaWxsPSIjMUI1RUYzIi8+Cjwvc3ZnPgo=">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="material-icons">vaccines</span>
+                <span class="brand-text">Vacinação Brasil</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Início</a>
+                <a href="#calendario" class="nav-link">Calendário</a>
+                <a href="#mitos" class="nav-link">Mitos &amp; Verdades</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#doencas" class="nav-link">Doenças</a>
+                <a href="#ministerio" class="nav-link">Ministério</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span class="material-icons">menu</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Vacinação no Brasil</h1>
+                <p class="hero-subtitle">Protegendo vidas através da imunização. Conheça a importância das vacinas e mantenha seu cartão de vacinação atualizado.</p>
+                <div class="hero-buttons">
+                    <a href="#calendario" class="btn btn-primary">Ver Calendário</a>
+                    <a href="https://www.gov.br/saude/pt-br/vacinacao" target="_blank" class="btn btn-secondary">Site Oficial</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1761162383/pplx_project_search_images/fc900a0d8b4657757e661fa6d107bee1b52e5c65.png" alt="Profissional aplicando vacina">
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <h2 class="section-title">Dados Importantes</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="material-icons stat-icon">trending_up</span>
+                    <h3>82,7%</h3>
+                    <p>dos brasileiros consideram a vacinação muito importante</p>
+                </div>
+                <div class="stat-card">
+                    <span class="material-icons stat-icon">shield</span>
+                    <h3>15 de 16</h3>
+                    <p>vacinas do calendário infantil tiveram aumento em 2024</p>
+                </div>
+                <div class="stat-card">
+                    <span class="material-icons stat-icon">medical_services</span>
+                    <h3>47</h3>
+                    <p>imunobiológicos disponíveis gratuitamente no SUS</p>
+                </div>
+                <div class="stat-card">
+                    <span class="material-icons stat-icon">location_on</span>
+                    <h3>36 mil+</h3>
+                    <p>salas de vacinação em todo o Brasil</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vaccination Calendar Section -->
+    <section id="calendario" class="section">
+        <div class="container">
+            <h2 class="section-title">Calendário de Vacinação</h2>
+            <div class="calendar-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="criancas">Crianças (0-4 anos)</button>
+                    <button class="tab-button" data-tab="adolescentes">Adolescentes</button>
+                </div>
+                
+                <div class="tab-content active" id="criancas">
+                    <div class="calendar-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker">👶</div>
+                            <div class="timeline-content">
+                                <h3>Ao nascer</h3>
+                                <ul>
+                                    <li>BCG (dose única)</li>
+                                    <li>Hepatite B (1ª dose)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">2m</div>
+                            <div class="timeline-content">
+                                <h3>2 meses</h3>
+                                <ul>
+                                    <li>Pentavalente (1ª dose)</li>
+                                    <li>VIP/Poliomielite (1ª dose)</li>
+                                    <li>Pneumocócica 10V (1ª dose)</li>
+                                    <li>Rotavírus (1ª dose)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">3m</div>
+                            <div class="timeline-content">
+                                <h3>3 meses</h3>
+                                <ul>
+                                    <li>Meningocócica C (1ª dose)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">4m</div>
+                            <div class="timeline-content">
+                                <h3>4 meses</h3>
+                                <ul>
+                                    <li>Pentavalente (2ª dose)</li>
+                                    <li>VIP/Poliomielite (2ª dose)</li>
+                                    <li>Pneumocócica 10V (2ª dose)</li>
+                                    <li>Rotavírus (2ª dose)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">6m</div>
+                            <div class="timeline-content">
+                                <h3>6 meses</h3>
+                                <ul>
+                                    <li>Pentavalente (3ª dose)</li>
+                                    <li>VIP/Poliomielite (3ª dose)</li>
+                                    <li>COVID-19 (1ª dose)</li>
+                                    <li>Influenza (dose anual)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">9m</div>
+                            <div class="timeline-content">
+                                <h3>9 meses</h3>
+                                <ul>
+                                    <li>Febre Amarela (1ª dose)</li>
+                                    <li>COVID-19 (3ª dose)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">12m</div>
+                            <div class="timeline-content">
+                                <h3>12 meses</h3>
+                                <ul>
+                                    <li>Tríplice Viral/SCR (1ª dose)</li>
+                                    <li>Pneumocócica 10V (reforço)</li>
+                                    <li>Meningocócica C (reforço)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">15m</div>
+                            <div class="timeline-content">
+                                <h3>15 meses</h3>
+                                <ul>
+                                    <li>Hepatite A (dose única)</li>
+                                    <li>VIP/Poliomielite (reforço)</li>
+                                    <li>DTP (reforço)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">4a</div>
+                            <div class="timeline-content">
+                                <h3>4 anos</h3>
+                                <ul>
+                                    <li>DTP (2º reforço)</li>
+                                    <li>Varicela (2ª dose)</li>
+                                    <li>Tetraviral (dose única)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="adolescentes">
+                    <div class="calendar-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker">9a</div>
+                            <div class="timeline-content">
+                                <h3>9 anos</h3>
+                                <ul>
+                                    <li>HPV (dose única para meninas e meninos)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">11-14a</div>
+                            <div class="timeline-content">
+                                <h3>11-14 anos</h3>
+                                <ul>
+                                    <li>Meningocócica ACWY (dose única)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">15a</div>
+                            <div class="timeline-content">
+                                <h3>15 anos</h3>
+                                <ul>
+                                    <li>dT (reforço a cada 10 anos)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Myths and Truths Section -->
+    <section id="mitos" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Mitos &amp; Verdades sobre Vacinas</h2>
+            <div class="myths-grid">
+                <div class="myth-card" data-type="MITO">
+                    <div class="card-front">
+                        <span class="myth-label myth">MITO</span>
+                        <h3>A vacina contra gripe causa gripe</h3>
+                        <span class="material-icons flip-icon">flip_to_back</span>
+                    </div>
+                    <div class="card-back">
+                        <span class="material-icons back-icon">info</span>
+                        <p>A vacina da gripe é feita com vírus inativado (morto). É impossível pegar gripe através da vacina.</p>
+                    </div>
+                </div>
+                
+                <div class="myth-card" data-type="MITO">
+                    <div class="card-front">
+                        <span class="myth-label myth">MITO</span>
+                        <h3>Doenças já erradicadas não precisam mais de vacinação</h3>
+                        <span class="material-icons flip-icon">flip_to_back</span>
+                    </div>
+                    <div class="card-back">
+                        <span class="material-icons back-icon">info</span>
+                        <p>Mesmo que uma doença esteja erradicada localmente, o vírus pode circular em outros países. A vacinação previne surtos e protege toda a população.</p>
+                    </div>
+                </div>
+                
+                <div class="myth-card" data-type="VERDADE">
+                    <div class="card-front">
+                        <span class="myth-label truth">VERDADE</span>
+                        <h3>As vacinas são seguras</h3>
+                        <span class="material-icons flip-icon">flip_to_back</span>
+                    </div>
+                    <div class="card-back">
+                        <span class="material-icons back-icon">info</span>
+                        <p>Todas as vacinas passam por rigorosos testes de segurança antes de serem aprovadas. Os benefícios superam amplamente os riscos de efeitos colaterais.</p>
+                    </div>
+                </div>
+                
+                <div class="myth-card" data-type="VERDADE">
+                    <div class="card-front">
+                        <span class="myth-label truth">VERDADE</span>
+                        <h3>É preciso tomar vacina contra gripe todos os anos</h3>
+                        <span class="material-icons flip-icon">flip_to_back</span>
+                    </div>
+                    <div class="card-back">
+                        <span class="material-icons back-icon">info</span>
+                        <p>A imunidade dura cerca de 12 meses e os vírus circulantes mudam a cada ano, por isso a vacina é reformulada anualmente.</p>
+                    </div>
+                </div>
+                
+                <div class="myth-card" data-type="MITO">
+                    <div class="card-front">
+                        <span class="myth-label myth">MITO</span>
+                        <h3>Crianças só podem receber uma vacina por vez</h3>
+                        <span class="material-icons flip-icon">flip_to_back</span>
+                    </div>
+                    <div class="card-back">
+                        <span class="material-icons back-icon">info</span>
+                        <p>É seguro administrar várias vacinas ao mesmo tempo. A vacinação combinada reduz o desconforto e o número de visitas ao posto.</p>
+                    </div>
+                </div>
+                
+                <div class="myth-card" data-type="VERDADE">
+                    <div class="card-front">
+                        <span class="myth-label truth">VERDADE</span>
+                        <h3>Gestantes devem se vacinar</h3>
+                        <span class="material-icons flip-icon">flip_to_back</span>
+                    </div>
+                    <div class="card-back">
+                        <span class="material-icons back-icon">info</span>
+                        <p>A vacinação de gestantes é muito importante, pois protege tanto a mãe quanto o bebê. Quando a mãe é vacinada, o bebê também fica protegido.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+        <div class="container">
+            <h2 class="section-title">Perguntas Frequentes</h2>
+            <div class="faq-search">
+                <div class="search-box">
+                    <span class="material-icons search-icon">search</span>
+                    <input type="text" id="faqSearch" placeholder="Buscar pergunta...">
+                </div>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>As vacinas são seguras?</h3>
+                        <span class="material-icons expand-icon">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! As vacinas são muito seguras. Todas passam por rigorosos testes de segurança e qualidade, incluindo estudos clínicos, antes de serem aprovadas. Reações são geralmente pequenas e temporárias.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Por que devemos vacinar as crianças?</h3>
+                        <span class="material-icons expand-icon">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>As vacinas protegem as crianças contra diversas doenças que podem causar sérias consequências e até morte, especialmente em pessoas com sistemas imunológicos em desenvolvimento, como os bebês.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>O que é imunidade coletiva?</h3>
+                        <span class="material-icons expand-icon">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A imunidade coletiva ocorre quando um número suficiente de pessoas em uma comunidade é vacinado. Isso proporciona proteção até para aqueles que não podem ser vacinados por motivos de saúde.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Pessoas resfriadas podem ser vacinadas?</h3>
+                        <span class="material-icons expand-icon">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim. As vacinas são contraindicadas apenas em caso de doenças agudas graves que incluem febre.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>O que preciso para me vacinar?</h3>
+                        <span class="material-icons expand-icon">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Basta comparecer a uma Unidade Básica de Saúde (UBS) com o cartão de vacinação ou documento de identificação. A vacinação é gratuita no SUS.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Já peguei COVID-19, preciso me vacinar?</h3>
+                        <span class="material-icons expand-icon">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! Pessoas que já tiveram COVID-19 devem ser vacinadas. A vacina proporciona imunidade mais duradoura e fortalece a imunidade natural.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Por que preciso tomar várias doses de vacina?</h3>
+                        <span class="material-icons expand-icon">expand_more</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A eficácia e segurança das vacinas foram avaliadas com esquemas de múltiplas doses. Todas as doses são necessárias para garantir proteção completa e duradoura.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preventable Diseases Section -->
+    <section id="doencas" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Doenças Preveníveis por Vacinas</h2>
+            <div class="diseases-table-container">
+                <table class="diseases-table">
+                    <thead>
+                        <tr>
+                            <th>Doença</th>
+                            <th>Vacina</th>
+                            <th>Proteção</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Tuberculose</td>
+                            <td>BCG</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>Hepatite B</td>
+                            <td>Hepatite B</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>Difteria, Tétano e Coqueluche</td>
+                            <td>DTP/Pentavalente</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>Poliomielite (Paralisia Infantil)</td>
+                            <td>VIP</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>Pneumonia e Meningite</td>
+                            <td>Pneumocócica 10V</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>Rotavírus</td>
+                            <td>Rotavírus</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>Meningite</td>
+                            <td>Meningocócica C/ACWY</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>Sarampo, Caxumba e Rubéola</td>
+                            <td>Tríplice Viral</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>Hepatite A</td>
+                            <td>Hepatite A</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>Varicela (Catapora)</td>
+                            <td>Varicela/Tetraviral</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>Febre Amarela</td>
+                            <td>Febre Amarela</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>HPV</td>
+                            <td>HPV</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>Gripe</td>
+                            <td>Influenza</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                        <tr>
+                            <td>COVID-19</td>
+                            <td>COVID-19</td>
+                            <td><span class="material-icons protection-icon">shield</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ministry of Health Section -->
+    <section id="ministerio" class="section">
+        <div class="container">
+            <h2 class="section-title">Programa Nacional de Imunizações</h2>
+            <div class="ministry-content">
+                <div class="ministry-info">
+                    <div class="pni-card">
+                        <div class="pni-header">
+                            <span class="material-icons pni-icon">health_and_safety</span>
+                            <div>
+                                <h3>PNI - Programa Nacional de Imunizações</h3>
+                                <p class="pni-year">Desde 1973</p>
+                            </div>
+                        </div>
+                        <p class="pni-description">Referência mundial em imunização, o PNI disponibiliza gratuitamente no SUS 47 imunobiológicos</p>
+                        
+                        <div class="pni-achievements">
+                            <h4>Conquistas do PNI:</h4>
+                            <ul>
+                                <li>✓ Erradicação da varíola</li>
+                                <li>✓ Eliminação da poliomielite</li>
+                                <li>✓ Eliminação da rubéola e síndrome da rubéola congênita</li>
+                                <li>✓ Recertificação de eliminação do sarampo em 2024</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="important-info">
+                        <h4>Informações Importantes</h4>
+                        <ul>
+                            <li>O calendário nacional contempla 19 vacinas que protegem em todos os ciclos de vida</li>
+                            <li>Todas as vacinas do SUS são gratuitas e disponíveis em mais de 36 mil salas de vacinação</li>
+                            <li>Três campanhas anuais: Influenza (gripe), Multivacinação e COVID-19</li>
+                            <li>Mais de 350 milhões de doses distribuídas anualmente pelo SUS</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="ministry-image">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1761162383/pplx_project_search_images/1353226165166018dd12485aad4f55daef3573b1.png" alt="Vacinação crianças Brasil">
+                </div>
+            </div>
+            
+            <div class="official-link">
+                <a href="https://www.gov.br/saude/pt-br/vacinacao" target="_blank" class="btn btn-primary btn-large">
+                    <span class="material-icons">launch</span>
+                    Acesse o Portal Oficial do Ministério da Saúde
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <span class="material-icons">vaccines</span>
+                        <span>Vacinação Brasil</span>
+                    </div>
+                    <p>Informações sobre vacinação baseadas em dados oficiais do Ministério da Saúde do Brasil.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="https://www.gov.br/saude/pt-br/vacinacao" target="_blank">Portal Oficial</a></li>
+                        <li><a href="#calendario">Calendário de Vacinação</a></li>
+                        <li><a href="#faq">Perguntas Frequentes</a></li>
+                        <li><a href="#mitos">Mitos &amp; Verdades</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Emergência</h4>
+                    <ul>
+                        <li><strong>SAMU:</strong> 192</li>
+                        <li><strong>Disque Saúde:</strong> 136</li>
+                        <li><strong>Ouvidoria SUS:</strong> 136</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Vacinação Brasil. Dados baseados no Ministério da Saúde do Brasil.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
